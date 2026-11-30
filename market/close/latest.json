@@ -2,11 +2,11 @@
   "schema_version": 1,
   "universe": "cn_main_board",
   "universe_label": "沪深主板A股",
-  "trade_date": "2026-11-27",
+  "trade_date": "2026-11-30",
   "session": "close",
-  "run_id": "20261127T213144669824+0800",
-  "fetched_at": "2026-11-27T21:31:44.669824+08:00",
-  "finished_at": "2026-11-27T21:31:56.736600+08:00",
+  "run_id": "20261130T150354415874+0800",
+  "fetched_at": "2026-11-30T15:03:54.415874+08:00",
+  "finished_at": "2026-11-30T15:04:06.082837+08:00",
   "status": "complete",
   "records": 3194,
   "expected_count": 3194,
@@ -23,9 +23,7 @@
     "invalid_codes": [],
     "stale_codes": [],
     "suspended_codes": [
-      "002717",
-      "600381",
-      "603398"
+      "002717"
     ],
     "missing_fields": {},
     "required_fields": [
@@ -64,175 +62,175 @@
   "files": {
     "snapshot.json": {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/snapshot.json",
-      "sha256": "9ed1f88562c007162a733bb4adfa914e92bcd3a3602236ed3190f579de90f1fb",
-      "bytes": 1792612
+      "sha256": "4b25221a423d17cf9d72e3811755afec77c23996a31098152622d2763261e904",
+      "bytes": 1793012
     },
     "quotes.csv": {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/quotes.csv",
-      "sha256": "34ee345269909a00178ebca55fffd928dd0e8e16d250fb4787d12ffe9335d1cb",
-      "bytes": 497748
+      "sha256": "ae0418de5d8ffb9759e7f16e813801b19d21f053bfb0720afb23699a7a928b2c",
+      "bytes": 498180
     }
   },
   "chunks": [
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-001.csv",
       "records": 100,
-      "sha256": "f6ddb0ddc1dcf21dc6462bab6910ec23ef8d1fcc954b4c22790c8171ded5a65e"
+      "sha256": "a9c37e00d42f1dca3e86d5ce9998de78a1631d5e0fe0c4f81f61152b8ed8a939"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-002.csv",
       "records": 100,
-      "sha256": "6e76f08203c6ff4b1970abe41e20193fbda9a088f3538d43de3a36c3cc5ab47a"
+      "sha256": "f446a06ff9207a2bc45d2870f2f2bf0ab5222e28e54175c432ba9e5413deb301"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-003.csv",
       "records": 100,
-      "sha256": "9c59165d9f4d004ab1d2cdc5f8d4f28d48d7ab913c782703a6b5c47bf4e9fa29"
+      "sha256": "6f646e8b180e7615b142b2c1f5408e230f36f504deec9de977b32cab2c3219d4"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-004.csv",
       "records": 100,
-      "sha256": "bb113d8749a52ef0cab07fd8ea468c89be44494f78cf9420eb941b0fc27164b8"
+      "sha256": "d1cf213eb9ccfb33c3c6c45bcfe851ec910f586ae928002851d87c27e8afc1c2"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-005.csv",
       "records": 100,
-      "sha256": "db7313057968d3e3cc14e2fb2dd05991c8ff9a0611f83473ef782455b1bfb937"
+      "sha256": "84ae5057dcfabcad42c98f063c2476ee0e0d722d8b58bddbe6de5b1e41147612"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-006.csv",
       "records": 100,
-      "sha256": "1f32bce6ccc656f2db6e904ab76bc74cdab2aca71c54b9f0b3a26ad3d0a12ac4"
+      "sha256": "74054fe6f4e9455aa2163f2ef3cadfb4c045768e046e03eaee07276f87f8ff7b"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-007.csv",
       "records": 100,
-      "sha256": "bcef08485f88085a931e682c22d85d1e591149409080e202a2ca16e98a71318a"
+      "sha256": "591f06c44bc6318288edd3a283d97b91a2ff302e0958fc8490cf27fddc2b62ca"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-008.csv",
       "records": 100,
-      "sha256": "2105e45356a43685c7c9d924b56776daaa24f4713f7045747966c2c3a8e993ff"
+      "sha256": "cd1619ff803eafe5669cf01ed040f06b1841d54e7aa1c555180ef29da472eb30"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-009.csv",
       "records": 100,
-      "sha256": "b548ca9c7d85bd721b2910bcc2c84d1ccc11f9a377a368e5e8efaa2094add0ee"
+      "sha256": "3cfe463c412167044377200c70b55f34cf59759d21875eba8fd07ba8fbcb39c9"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-010.csv",
       "records": 100,
-      "sha256": "5076574c80d46cee7a015f38f508f15c5c296b04030d80eab1fa897df2259b63"
+      "sha256": "52b011336449b37be3d082b1ef5e3145985746533d5a8ee9ddc4e2005da82b81"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-011.csv",
       "records": 100,
-      "sha256": "9a150a445a3cbb42d3b8279af9c63a7258e7b0c7a144850d2697a37e3ffc6831"
+      "sha256": "e2a7bc5691cd85ec7b12fca91ccfc9bbc3b16686417fd262cf902419a132d2f3"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-012.csv",
       "records": 100,
-      "sha256": "a30bdd377c82c95dcc375c8a5a285ad77b3479f81520d345cdab0abf69a133dc"
+      "sha256": "852a002c50b1797b86433bb701b0e62cfdf6ec5d194d15bb9f224129ba9a3eb3"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-013.csv",
       "records": 100,
-      "sha256": "8037fbeb63b7a7e9720efc72df6d30a777cd14151cc37a668fb1b8cd9c37f674"
+      "sha256": "508b72ac3d5ad710fae43f820b9ec5a5fe6a08feaeb4927c430f2530033479e2"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-014.csv",
       "records": 100,
-      "sha256": "bfee7269c1e2515a560c6a009ee2bd7e5632f8d158e2bd423148cf0c19e8ff32"
+      "sha256": "02bb31e293f77d742111807854405a5a1050404676849bb878bcd231bbdb01c5"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-015.csv",
       "records": 100,
-      "sha256": "848fe96243d1dc3d330cb6dce3e4d94bde0a71c78cb909db3a4113966e51d85a"
+      "sha256": "3cee88081571c9bedead48cdc3f98c3c51ea61bc1c096468ba1049ca57349222"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-016.csv",
       "records": 100,
-      "sha256": "727cff984a99dc09a1d9e3c4a9b5fa92eca0300d1f38ef84a54f07f78b1d463c"
+      "sha256": "465226723b7ffadedf22fc7fae86a8a098ba3ced74a1c35bba45c84248c5a253"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-017.csv",
       "records": 100,
-      "sha256": "d13394c4e5014ca2113f33ab7daae7b436fa442ed9868b24eb01eb2c8eef4dcb"
+      "sha256": "8ad1023a24b984511733d927c9754da5f94dc5f4b5770e452a43da6e47314110"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-018.csv",
       "records": 100,
-      "sha256": "b6ae4cf9933584e3a1ded6b7800c0e749723e0bdc460a1ab518ba21c90243913"
+      "sha256": "eb9fcf5801f6ee6ff2dd75208804ebcc9a9ef2672ab47ac1ed21dc66c3cdc375"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-019.csv",
       "records": 100,
-      "sha256": "d87291eb5eaf7b5455eb0dc74781219f3c504558c0e26a4f58aa7d688ab27f51"
+      "sha256": "bdbec923c3f4ec71f25974bf3f0fe38754f7d5e66417f3dc2a97ed37773d4523"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-020.csv",
       "records": 100,
-      "sha256": "db36af690c7dd6bc5294227783f8a8b4cfa3dd053f321ab40eb5d410764bc389"
+      "sha256": "3eedcff9b9b8fbbabbb9731011f5bc074bdf65a35df372b59024e1836cb02621"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-021.csv",
       "records": 100,
-      "sha256": "edde7aaaccde9dd4c45dbc4f82c2aaa0a610d185f27c6c9ddf0893c5044e08cc"
+      "sha256": "409a585b6904e5bc8519bd614e0feb261896890ba575ccdf8a67448e8710e070"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-022.csv",
       "records": 100,
-      "sha256": "03d8bb8313721d20dbdfadcdf7c329d1161243ddfd20c698ab783a8a8f9e3224"
+      "sha256": "bf1675d4bb88cf3ae83e3d85f1191817b674d3ea2f98646d24f4d2a98eb860d3"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-023.csv",
       "records": 100,
-      "sha256": "7441f3131590860329c1f01494c672a9f8c2bdbbfd76af35b5a675c1650d7092"
+      "sha256": "14d429fd9ce7ad947a0dbe9d26d0f3f4f61c9357e1a5d64c5295e11dba3c3cbb"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-024.csv",
       "records": 100,
-      "sha256": "d3b159b77ce575127e7dbcc5726b4e60977030d224e4b3f7d6acb185b0e0f44f"
+      "sha256": "2d8f9a67224459a2e566ac6506134f17c859530bba0e232e5cb5e8ff84251c47"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-025.csv",
       "records": 100,
-      "sha256": "5759a2a798e3cbbdf66e6b09a9ea4e1b83df973d70bad8caf31a40417a8dc3fb"
+      "sha256": "528efca03d48321ac7411d88ace688c94ca705561387465d4d39151ca0071f67"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-026.csv",
       "records": 100,
-      "sha256": "85b6e86a659271a1b98624f634a68fd1c2f369e5a5c6a8d92100da771e6f1e0d"
+      "sha256": "7c1e5a8bd2bdf32a727508eaab7ed3f90dc023be2077b37fe3d109ad87b1e62f"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-027.csv",
       "records": 100,
-      "sha256": "1eddc5edb5ba1f1c7ca1b056fff18deb4ce594c10f11aa216806277dcb5aa7fb"
+      "sha256": "5dfde0dfa4d3aed0283a1be71a3d87ad4d78560678a240677e0e129fc2553c30"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-028.csv",
       "records": 100,
-      "sha256": "6c2a1d526abea50d60d8626199870d648c56841be2faddca8f5c31426e3a9ba1"
+      "sha256": "3fbde7166bc8aa2f5006fc9807630cb8407058f668f5d5abbc5075ce619da09a"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-029.csv",
       "records": 100,
-      "sha256": "8092759b6e9477f56d0b63e546b3daefe76fe3861a492cda91fd54f5dca326d6"
+      "sha256": "e589deb526e91ac67959e47183d1d5d1b25f46c5c01152cd0e4537fbf11b7e27"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-030.csv",
       "records": 100,
-      "sha256": "9b9b7fcfeec56d7683cc5e131325a8894248c909715f8595d5db126e33ecc12e"
+      "sha256": "85350f054f15208fef6b85579aa65e7cae58954d80ba4e7a5ec21d0c5565305e"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-031.csv",
       "records": 100,
-      "sha256": "ee4b6e4fea7559046facad8bb10fdfc18d2ec130d62e4445835fb7446e957443"
+      "sha256": "1e212b204cfb31fbd9890d770163a78dcff010219c031db52ca3f8afd425d1ba"
     },
     {
       "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/chunks/part-032.csv",
       "records": 94,
-      "sha256": "a58756993651ff71975fe175a4e255ae5d8806f731073915bc7570ae1b906ff4"
+      "sha256": "de47fcfb18b992062caf7ec3181a5f87665baa6bb635df41acd392f9e862a05c"
     }
   ],
   "reading_instructions": "先检查trade_date、session、status、coverage和quality。下载snapshot.json或quotes.csv读取全部股票；网页工具若截断，按chunks逐片读取并核对条数与SHA256。缺失/null不可当作零；partial不可称为完整快照。午盘与收盘独立保存。"
