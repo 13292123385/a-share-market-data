@@ -1,11 +1,11 @@
 {
-  "trade_date": "2026-12-01",
-  "fetched_at": "2026-12-01T21:24:57.359051+08:00",
-  "records": 5581,
+  "trade_date": "2026-12-02",
+  "fetched_at": "2026-12-02T20:53:03.661771+08:00",
+  "records": 5582,
   "status": "available",
   "source": "新浪",
   "coverage_status": "code_coverage_matched",
-  "expected_count": 5581,
+  "expected_count": 5582,
   "all_market_verified": false,
   "note": "日线归档中的逐股实时快照；不保证报价日期及收盘时点。null是缺失，不是零。",
   "fields": [
@@ -196,180 +196,180 @@
       "file": "market_snapshot/part-027.json",
       "records": 100,
       "first_code": "688699",
-      "last_code": "000036"
+      "last_code": "000035"
     },
     {
       "file": "market_snapshot/part-028.json",
       "records": 100,
-      "first_code": "000037",
-      "last_code": "000548"
+      "first_code": "000036",
+      "last_code": "000547"
     },
     {
       "file": "market_snapshot/part-029.json",
       "records": 100,
-      "first_code": "000550",
-      "last_code": "000709"
+      "first_code": "000548",
+      "last_code": "000708"
     },
     {
       "file": "market_snapshot/part-030.json",
       "records": 100,
-      "first_code": "000710",
-      "last_code": "000877"
+      "first_code": "000709",
+      "last_code": "000876"
     },
     {
       "file": "market_snapshot/part-031.json",
       "records": 100,
-      "first_code": "000878",
-      "last_code": "001216"
+      "first_code": "000877",
+      "last_code": "001215"
     },
     {
       "file": "market_snapshot/part-032.json",
       "records": 100,
-      "first_code": "001217",
-      "last_code": "001395"
+      "first_code": "001216",
+      "last_code": "001393"
     },
     {
       "file": "market_snapshot/part-033.json",
       "records": 100,
-      "first_code": "001396",
-      "last_code": "002098"
+      "first_code": "001395",
+      "last_code": "002097"
     },
     {
       "file": "market_snapshot/part-034.json",
       "records": 100,
-      "first_code": "002099",
-      "last_code": "002202"
+      "first_code": "002098",
+      "last_code": "002201"
     },
     {
       "file": "market_snapshot/part-035.json",
       "records": 100,
-      "first_code": "002203",
-      "last_code": "002309"
+      "first_code": "002202",
+      "last_code": "002307"
     },
     {
       "file": "market_snapshot/part-036.json",
       "records": 100,
-      "first_code": "002310",
-      "last_code": "002414"
+      "first_code": "002309",
+      "last_code": "002413"
     },
     {
       "file": "market_snapshot/part-037.json",
       "records": 100,
-      "first_code": "002415",
-      "last_code": "002529"
+      "first_code": "002414",
+      "last_code": "002528"
     },
     {
       "file": "market_snapshot/part-038.json",
       "records": 100,
-      "first_code": "002530",
-      "last_code": "002634"
+      "first_code": "002529",
+      "last_code": "002633"
     },
     {
       "file": "market_snapshot/part-039.json",
       "records": 100,
-      "first_code": "002635",
-      "last_code": "002745"
+      "first_code": "002634",
+      "last_code": "002743"
     },
     {
       "file": "market_snapshot/part-040.json",
       "records": 100,
-      "first_code": "002746",
-      "last_code": "002860"
+      "first_code": "002745",
+      "last_code": "002859"
     },
     {
       "file": "market_snapshot/part-041.json",
       "records": 100,
-      "first_code": "002861",
-      "last_code": "002970"
+      "first_code": "002860",
+      "last_code": "002969"
     },
     {
       "file": "market_snapshot/part-042.json",
       "records": 100,
-      "first_code": "002971",
-      "last_code": "300034"
+      "first_code": "002970",
+      "last_code": "300033"
     },
     {
       "file": "market_snapshot/part-043.json",
       "records": 100,
-      "first_code": "300035",
-      "last_code": "300144"
+      "first_code": "300034",
+      "last_code": "300143"
     },
     {
       "file": "market_snapshot/part-044.json",
       "records": 100,
-      "first_code": "300145",
-      "last_code": "300250"
+      "first_code": "300144",
+      "last_code": "300249"
     },
     {
       "file": "market_snapshot/part-045.json",
       "records": 100,
-      "first_code": "300251",
-      "last_code": "300364"
+      "first_code": "300250",
+      "last_code": "300363"
     },
     {
       "file": "market_snapshot/part-046.json",
       "records": 100,
-      "first_code": "300365",
-      "last_code": "300470"
+      "first_code": "300364",
+      "last_code": "300469"
     },
     {
       "file": "market_snapshot/part-047.json",
       "records": 100,
-      "first_code": "300471",
-      "last_code": "300575"
+      "first_code": "300470",
+      "last_code": "300573"
     },
     {
       "file": "market_snapshot/part-048.json",
       "records": 100,
-      "first_code": "300576",
-      "last_code": "300677"
+      "first_code": "300575",
+      "last_code": "300676"
     },
     {
       "file": "market_snapshot/part-049.json",
       "records": 100,
-      "first_code": "300678",
-      "last_code": "300785"
+      "first_code": "300677",
+      "last_code": "300784"
     },
     {
       "file": "market_snapshot/part-050.json",
       "records": 100,
-      "first_code": "300786",
-      "last_code": "300888"
+      "first_code": "300785",
+      "last_code": "300887"
     },
     {
       "file": "market_snapshot/part-051.json",
       "records": 100,
-      "first_code": "300889",
-      "last_code": "300994"
+      "first_code": "300888",
+      "last_code": "300993"
     },
     {
       "file": "market_snapshot/part-052.json",
       "records": 100,
-      "first_code": "300995",
-      "last_code": "301102"
+      "first_code": "300994",
+      "last_code": "301101"
     },
     {
       "file": "market_snapshot/part-053.json",
       "records": 100,
-      "first_code": "301103",
-      "last_code": "301221"
+      "first_code": "301102",
+      "last_code": "301220"
     },
     {
       "file": "market_snapshot/part-054.json",
       "records": 100,
-      "first_code": "301222",
-      "last_code": "301348"
+      "first_code": "301221",
+      "last_code": "301345"
     },
     {
       "file": "market_snapshot/part-055.json",
       "records": 100,
-      "first_code": "301349",
-      "last_code": "301556"
+      "first_code": "301348",
+      "last_code": "301555"
     },
     {
       "file": "market_snapshot/part-056.json",
-      "records": 81,
-      "first_code": "301557",
+      "records": 82,
+      "first_code": "301556",
       "last_code": "689009"
     }
   ]
