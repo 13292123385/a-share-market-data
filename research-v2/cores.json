@@ -1,4 +1,270 @@
 {
-  "机器人": [],
-  "光通信": []
+  "机器人": [
+    {
+      "code": "000026",
+      "name": "飞亚达",
+      "theme_id": "机器人",
+      "observation_date": "2026-12-03",
+      "seat": "A",
+      "roles": [
+        "涨幅王"
+      ],
+      "role_status": "provisional_active_stock_sample",
+      "selection_scope": "dated_active_stock_sample_not_all_constituents",
+      "mapping_confidence": "dated_secondary_association",
+      "round_start": "2026-11-24",
+      "round_baseline_date": "2026-11-23",
+      "round_start_basis": "dated_strength_signal_after_confirmed_break",
+      "round_start_left_censored": false,
+      "round_identity_verified": false,
+      "round_start_kind": "observed_signal_segment",
+      "round_return_pct": 28.9538,
+      "return_5d_pct": 33.3669,
+      "return_1d_pct": -3.3552,
+      "raw_round_price_change_pct": null,
+      "raw_price_change_5d_pct": null,
+      "adjustment": "qfq",
+      "return_kind": "qfq_price_change_not_strategy_return",
+      "drawdown_pct": -3.3552,
+      "drawdown_kind": "close_from_observed_round_peak",
+      "lifecycle_stage": "回撤观察",
+      "current_height": null,
+      "max_height": 3.0,
+      "relative_strength_5d_pct": null,
+      "relative_strength_unit": "percentage_points_above_compounded_market_return",
+      "leadership_status": "pending_confirmation",
+      "recent_strong_signal_dates": [
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01"
+      ],
+      "current_limit_up": null,
+      "all_day_one_word": null,
+      "first_seal": null,
+      "last_close": 26.5,
+      "status_lost_conditions": [
+        "连续3个已知交易日收盘下跌",
+        "最近3个交易日无有效强势信号",
+        "最近3个交易日无可验证的本题材关联",
+        "同角色出现证据更充分的新核心"
+      ],
+      "risks": [
+        "观察身份不保证成交；次日条件需盘中确认",
+        "T+1下当天买入不能当天退出",
+        "全天一字板状态未知"
+      ],
+      "execution_verified": false,
+      "entry_price": null,
+      "actual_return": null,
+      "role_evidence": {
+        "涨幅王": {
+          "basis": "窗口内有日期证据的最近观察分段至今前复权价格涨幅领先；不是真实行情起点或策略收益",
+          "sample_size": 30,
+          "observation_date": "2026-12-03",
+          "scope": "dated_active_stock_sample_not_all_constituents"
+        }
+      }
+    },
+    {
+      "code": "603608",
+      "name": "天创股份",
+      "theme_id": "机器人",
+      "observation_date": "2026-12-03",
+      "seat": "A",
+      "roles": [
+        "爆发王"
+      ],
+      "role_status": "provisional_active_stock_sample",
+      "selection_scope": "dated_active_stock_sample_not_all_constituents",
+      "mapping_confidence": "dated_published_reason_business_unverified",
+      "round_start": "2026-12-03",
+      "round_baseline_date": "2026-12-02",
+      "round_start_basis": "dated_strength_signal_after_confirmed_break",
+      "round_start_left_censored": false,
+      "round_identity_verified": false,
+      "round_start_kind": "observed_signal_segment",
+      "round_return_pct": 7.1066,
+      "return_5d_pct": 56.8773,
+      "return_1d_pct": 7.1066,
+      "raw_round_price_change_pct": null,
+      "raw_price_change_5d_pct": null,
+      "adjustment": "qfq",
+      "return_kind": "qfq_price_change_not_strategy_return",
+      "drawdown_pct": 0.0,
+      "drawdown_kind": "close_from_observed_round_peak",
+      "lifecycle_stage": "断板",
+      "current_height": null,
+      "max_height": 4.0,
+      "relative_strength_5d_pct": null,
+      "relative_strength_unit": "percentage_points_above_compounded_market_return",
+      "leadership_status": "pending_confirmation",
+      "recent_strong_signal_dates": [
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "current_limit_up": false,
+      "all_day_one_word": null,
+      "first_seal": "10:54:41",
+      "last_close": 21.1,
+      "status_lost_conditions": [
+        "连续3个已知交易日收盘下跌",
+        "最近3个交易日无有效强势信号",
+        "最近3个交易日无可验证的本题材关联",
+        "同角色出现证据更充分的新核心"
+      ],
+      "risks": [
+        "观察身份不保证成交；次日条件需盘中确认",
+        "T+1下当天买入不能当天退出",
+        "全天一字板状态未知"
+      ],
+      "execution_verified": false,
+      "entry_price": null,
+      "actual_return": null,
+      "role_evidence": {
+        "爆发王": {
+          "basis": "最近1至5个交易日的前复权价格涨幅领先，且最近3日有本题材强势证据",
+          "sample_size": 31,
+          "observation_date": "2026-12-03",
+          "scope": "dated_active_stock_sample_not_all_constituents"
+        }
+      }
+    }
+  ],
+  "光通信": [
+    {
+      "code": "002281",
+      "name": "光迅科技",
+      "theme_id": "光通信",
+      "observation_date": "2026-12-03",
+      "seat": "B",
+      "roles": [
+        "爆发王"
+      ],
+      "role_status": "provisional_active_stock_sample",
+      "selection_scope": "dated_active_stock_sample_not_all_constituents",
+      "mapping_confidence": "dated_published_reason_business_unverified",
+      "round_start": "2026-12-03",
+      "round_baseline_date": "2026-12-02",
+      "round_start_basis": "dated_strength_signal_after_confirmed_break",
+      "round_start_left_censored": false,
+      "round_identity_verified": false,
+      "round_start_kind": "observed_signal_segment",
+      "round_return_pct": 6.7576,
+      "return_5d_pct": 56.3053,
+      "return_1d_pct": 6.7576,
+      "raw_round_price_change_pct": null,
+      "raw_price_change_5d_pct": null,
+      "adjustment": "qfq",
+      "return_kind": "qfq_price_change_not_strategy_return",
+      "drawdown_pct": 0.0,
+      "drawdown_kind": "close_from_observed_round_peak",
+      "lifecycle_stage": "断板",
+      "current_height": null,
+      "max_height": 4.0,
+      "relative_strength_5d_pct": null,
+      "relative_strength_unit": "percentage_points_above_compounded_market_return",
+      "leadership_status": "pending_confirmation",
+      "recent_strong_signal_dates": [
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "current_limit_up": false,
+      "all_day_one_word": null,
+      "first_seal": "09:51:42",
+      "last_close": 123.7,
+      "status_lost_conditions": [
+        "连续3个已知交易日收盘下跌",
+        "最近3个交易日无有效强势信号",
+        "最近3个交易日无可验证的本题材关联",
+        "同角色出现证据更充分的新核心"
+      ],
+      "risks": [
+        "观察身份不保证成交；次日条件需盘中确认",
+        "T+1下当天买入不能当天退出",
+        "全天一字板状态未知"
+      ],
+      "execution_verified": false,
+      "entry_price": null,
+      "actual_return": null,
+      "role_evidence": {
+        "爆发王": {
+          "basis": "最近1至5个交易日的前复权价格涨幅领先，且最近3日有本题材强势证据",
+          "sample_size": 15,
+          "observation_date": "2026-12-03",
+          "scope": "dated_active_stock_sample_not_all_constituents"
+        }
+      }
+    },
+    {
+      "code": "603306",
+      "name": "华懋科技",
+      "theme_id": "光通信",
+      "observation_date": "2026-12-03",
+      "seat": "B",
+      "roles": [
+        "涨幅王"
+      ],
+      "role_status": "provisional_active_stock_sample",
+      "selection_scope": "dated_active_stock_sample_not_all_constituents",
+      "mapping_confidence": "dated_secondary_association",
+      "round_start": "2026-11-27",
+      "round_baseline_date": "2026-11-26",
+      "round_start_basis": "first_dated_strength_signal_in_window",
+      "round_start_left_censored": false,
+      "round_identity_verified": false,
+      "round_start_kind": "observed_signal_segment",
+      "round_return_pct": 34.7959,
+      "return_5d_pct": 34.7959,
+      "return_1d_pct": -0.1235,
+      "raw_round_price_change_pct": null,
+      "raw_price_change_5d_pct": null,
+      "adjustment": "qfq",
+      "return_kind": "qfq_price_change_not_strategy_return",
+      "drawdown_pct": -0.1235,
+      "drawdown_kind": "close_from_observed_round_peak",
+      "lifecycle_stage": "回撤观察",
+      "current_height": null,
+      "max_height": 3.0,
+      "relative_strength_5d_pct": null,
+      "relative_strength_unit": "percentage_points_above_compounded_market_return",
+      "leadership_status": "pending_confirmation",
+      "recent_strong_signal_dates": [
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01"
+      ],
+      "current_limit_up": null,
+      "all_day_one_word": null,
+      "first_seal": null,
+      "last_close": 48.54,
+      "status_lost_conditions": [
+        "连续3个已知交易日收盘下跌",
+        "最近3个交易日无有效强势信号",
+        "最近3个交易日无可验证的本题材关联",
+        "同角色出现证据更充分的新核心"
+      ],
+      "risks": [
+        "观察身份不保证成交；次日条件需盘中确认",
+        "T+1下当天买入不能当天退出",
+        "全天一字板状态未知"
+      ],
+      "execution_verified": false,
+      "entry_price": null,
+      "actual_return": null,
+      "role_evidence": {
+        "涨幅王": {
+          "basis": "窗口内有日期证据的最近观察分段至今前复权价格涨幅领先；不是真实行情起点或策略收益",
+          "sample_size": 15,
+          "observation_date": "2026-12-03",
+          "scope": "dated_active_stock_sample_not_all_constituents"
+        }
+      }
+    }
+  ]
 }
