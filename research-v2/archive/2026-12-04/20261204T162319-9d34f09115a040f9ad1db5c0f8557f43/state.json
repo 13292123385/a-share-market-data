@@ -1,0 +1,13 @@
+{
+  "target_date": "2026-12-04",
+  "seats": {
+    "A": null,
+    "B": null,
+    "C": null
+  },
+  "pending": null,
+  "policy": {
+    "swap_margin": 5.0,
+    "swap_confirm_sessions": 2
+  }
+}

@@ -1,8 +1,8 @@
 {
-  "target_date": "2026-12-03",
+  "target_date": "2026-12-04",
   "seats": {
-    "A": "机器人",
-    "B": "光通信",
+    "A": null,
+    "B": null,
     "C": null
   },
   "pending": null,
