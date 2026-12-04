@@ -100,6 +100,16 @@
     "entry_price": null
   },
   {
+    "code": "002281",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
     "code": "603608",
     "observation_date": "2026-11-27",
     "price": {
@@ -195,6 +205,16 @@
     },
     "status": "available",
     "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
+    "code": "603608",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
     "volume_unit": "provider_reported_unverified",
     "execution_verified": false,
     "entry_price": null
@@ -310,6 +330,26 @@
       "close": 22.36,
       "volume": 2890816.0,
       "amount": 6443822400.0,
+      "adjustment": "none",
+      "source": "AKShare / 腾讯"
+    },
+    "status": "available",
+    "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
+    "code": "000158",
+    "observation_date": "2026-12-04",
+    "price": {
+      "date": "2026-12-04",
+      "open": 23.32,
+      "high": 24.48,
+      "low": 22.6,
+      "close": 24.19,
+      "volume": 5151488.0,
+      "amount": 12089797300.0,
       "adjustment": "none",
       "source": "AKShare / 腾讯"
     },
@@ -660,6 +700,16 @@
     "entry_price": null
   },
   {
+    "code": "002148",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
     "code": "002197",
     "observation_date": "2026-11-25",
     "price": {
@@ -800,6 +850,16 @@
     "entry_price": null
   },
   {
+    "code": "002197",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
     "code": "002261",
     "observation_date": "2026-11-26",
     "price": {
@@ -915,6 +975,16 @@
     },
     "status": "available",
     "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
+    "code": "002261",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
     "volume_unit": "provider_reported_unverified",
     "execution_verified": false,
     "entry_price": null
@@ -1115,6 +1185,16 @@
     },
     "status": "available",
     "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
+    "code": "002548",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
     "volume_unit": "provider_reported_unverified",
     "execution_verified": false,
     "entry_price": null
@@ -1335,6 +1415,16 @@
     },
     "status": "available",
     "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
+    "code": "002579",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
     "volume_unit": "provider_reported_unverified",
     "execution_verified": false,
     "entry_price": null
@@ -1700,6 +1790,16 @@
     "entry_price": null
   },
   {
+    "code": "002623",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
     "code": "002651",
     "observation_date": "2026-11-24",
     "price": {
@@ -1855,6 +1955,16 @@
     },
     "status": "available",
     "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
+    "code": "002651",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
     "volume_unit": "provider_reported_unverified",
     "execution_verified": false,
     "entry_price": null
@@ -2160,6 +2270,16 @@
     "entry_price": null
   },
   {
+    "code": "002685",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
     "code": "002771",
     "observation_date": "2026-11-17",
     "price": {
@@ -2420,6 +2540,16 @@
     "entry_price": null
   },
   {
+    "code": "002771",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
     "code": "002872",
     "observation_date": "2026-11-24",
     "price": {
@@ -2575,6 +2705,16 @@
     },
     "status": "available",
     "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
+    "code": "002872",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
     "volume_unit": "provider_reported_unverified",
     "execution_verified": false,
     "entry_price": null
@@ -2760,6 +2900,16 @@
     "entry_price": null
   },
   {
+    "code": "600814",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
     "code": "603030",
     "observation_date": "2026-11-24",
     "price": {
@@ -2882,6 +3032,16 @@
   {
     "code": "603030",
     "observation_date": "2026-12-03",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
+    "code": "603030",
+    "observation_date": "2026-12-04",
     "price": null,
     "status": "missing_price",
     "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
@@ -3150,6 +3310,16 @@
     "entry_price": null
   },
   {
+    "code": "603324",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
     "code": "603373",
     "observation_date": "2026-11-26",
     "price": {
@@ -3265,6 +3435,16 @@
     },
     "status": "available",
     "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
+    "code": "603373",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
     "volume_unit": "provider_reported_unverified",
     "execution_verified": false,
     "entry_price": null
@@ -3650,6 +3830,16 @@
     "entry_price": null
   },
   {
+    "code": "603706",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
     "code": "603960",
     "observation_date": "2026-11-20",
     "price": {
@@ -3845,6 +4035,16 @@
     },
     "status": "available",
     "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
+    "code": "603960",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
     "volume_unit": "provider_reported_unverified",
     "execution_verified": false,
     "entry_price": null
@@ -4175,6 +4375,16 @@
     },
     "status": "available",
     "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
+    "code": "605255",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
     "volume_unit": "provider_reported_unverified",
     "execution_verified": false,
     "entry_price": null
@@ -4780,6 +4990,26 @@
     "entry_price": null
   },
   {
+    "code": "000678",
+    "observation_date": "2026-12-04",
+    "price": {
+      "date": "2026-12-04",
+      "open": 17.61,
+      "high": 18.8,
+      "low": 16.69,
+      "close": 16.69,
+      "volume": 1036912.0,
+      "amount": 1826032800.0,
+      "adjustment": "none",
+      "source": "AKShare / 腾讯"
+    },
+    "status": "available",
+    "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
     "code": "001219",
     "observation_date": "2026-10-26",
     "price": {
@@ -5360,6 +5590,16 @@
     "entry_price": null
   },
   {
+    "code": "001219",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
     "code": "002086",
     "observation_date": "2026-10-29",
     "price": {
@@ -5880,6 +6120,16 @@
     "entry_price": null
   },
   {
+    "code": "002086",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
     "code": "002088",
     "observation_date": "2026-11-03",
     "price": {
@@ -6330,6 +6580,26 @@
       "close": 7.11,
       "volume": 9765700.0,
       "amount": 69704000.0,
+      "adjustment": "none",
+      "source": "AKShare / 腾讯"
+    },
+    "status": "available",
+    "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
+    "code": "002088",
+    "observation_date": "2026-12-04",
+    "price": {
+      "date": "2026-12-04",
+      "open": 7.1,
+      "high": 7.19,
+      "low": 6.54,
+      "close": 6.55,
+      "volume": 14051200.0,
+      "amount": 95771200.00000001,
       "adjustment": "none",
       "source": "AKShare / 腾讯"
     },
@@ -6880,6 +7150,16 @@
     "entry_price": null
   },
   {
+    "code": "002172",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
     "code": "002578",
     "observation_date": "2026-11-02",
     "price": {
@@ -7355,6 +7635,16 @@
     },
     "status": "available",
     "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
+    "code": "002578",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
     "volume_unit": "provider_reported_unverified",
     "execution_verified": false,
     "entry_price": null
@@ -7930,6 +8220,26 @@
       "close": 26.4,
       "volume": 65409300.0,
       "amount": 1805975700.0,
+      "adjustment": "none",
+      "source": "AKShare / 腾讯"
+    },
+    "status": "available",
+    "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
+    "code": "002708",
+    "observation_date": "2026-12-04",
+    "price": {
+      "date": "2026-12-04",
+      "open": 26.41,
+      "high": 29.04,
+      "low": 26.34,
+      "close": 27.06,
+      "volume": 109701800.0,
+      "amount": 3070760100.0,
       "adjustment": "none",
       "source": "AKShare / 腾讯"
     },
@@ -8540,6 +8850,26 @@
     "entry_price": null
   },
   {
+    "code": "002724",
+    "observation_date": "2026-12-04",
+    "price": {
+      "date": "2026-12-04",
+      "open": 9.95,
+      "high": 10.8,
+      "low": 9.78,
+      "close": 10.29,
+      "volume": 102849200.0,
+      "amount": 1060481600.0,
+      "adjustment": "none",
+      "source": "AKShare / 腾讯"
+    },
+    "status": "available",
+    "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
     "code": "600261",
     "observation_date": "2026-10-29",
     "price": {
@@ -9060,6 +9390,16 @@
     "entry_price": null
   },
   {
+    "code": "600261",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
     "code": "600327",
     "observation_date": "2026-11-06",
     "price": {
@@ -9455,6 +9795,16 @@
     },
     "status": "available",
     "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
+    "code": "600327",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
     "volume_unit": "provider_reported_unverified",
     "execution_verified": false,
     "entry_price": null
@@ -10060,6 +10410,26 @@
     "entry_price": null
   },
   {
+    "code": "600838",
+    "observation_date": "2026-12-04",
+    "price": {
+      "date": "2026-12-04",
+      "open": 8.78,
+      "high": 8.93,
+      "low": 8.21,
+      "close": 8.27,
+      "volume": 42024700.0,
+      "amount": 356992100.0,
+      "adjustment": "none",
+      "source": "AKShare / 腾讯"
+    },
+    "status": "available",
+    "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
     "code": "601599",
     "observation_date": "2026-11-02",
     "price": {
@@ -10535,6 +10905,16 @@
     },
     "status": "available",
     "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
+    "code": "601599",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
     "volume_unit": "provider_reported_unverified",
     "execution_verified": false,
     "entry_price": null
@@ -11130,6 +11510,26 @@
       "close": 6.3,
       "volume": 10559200.0,
       "amount": 66533400.0,
+      "adjustment": "none",
+      "source": "AKShare / 腾讯"
+    },
+    "status": "available",
+    "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
+    "code": "603028",
+    "observation_date": "2026-12-04",
+    "price": {
+      "date": "2026-12-04",
+      "open": 6.3,
+      "high": 6.45,
+      "low": 5.88,
+      "close": 5.9,
+      "volume": 14081900.0,
+      "amount": 86337000.0,
       "adjustment": "none",
       "source": "AKShare / 腾讯"
     },
@@ -11740,6 +12140,16 @@
     "entry_price": null
   },
   {
+    "code": "603278",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
     "code": "603366",
     "observation_date": "2026-11-06",
     "price": {
@@ -12135,6 +12545,16 @@
     },
     "status": "available",
     "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
+    "code": "603366",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
     "volume_unit": "provider_reported_unverified",
     "execution_verified": false,
     "entry_price": null
@@ -12595,6 +13015,16 @@
     },
     "status": "available",
     "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
+    "code": "603381",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
     "volume_unit": "provider_reported_unverified",
     "execution_verified": false,
     "entry_price": null
@@ -13195,6 +13625,16 @@
     },
     "status": "available",
     "missing_reason": null,
+    "volume_unit": "provider_reported_unverified",
+    "execution_verified": false,
+    "entry_price": null
+  },
+  {
+    "code": "603528",
+    "observation_date": "2026-12-04",
+    "price": null,
+    "status": "missing_price",
+    "missing_reason": "provider_missing_or_invalid; suspension_not_inferred",
     "volume_unit": "provider_reported_unverified",
     "execution_verified": false,
     "entry_price": null
