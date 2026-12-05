@@ -1,6 +1,6 @@
 {
   "trade_date": "2026-12-04",
-  "published_at": "2026-12-05T09:54:06.135890+08:00",
+  "published_at": "2026-12-05T18:50:50.826339+08:00",
   "fetched_at": "2026-12-04T21:25:53.564257+08:00",
   "collection_status": "complete",
   "status": "complete",
@@ -82,13 +82,15 @@
     "note": "按交易日追踪首板后第1/2个交易日，不推断成交或策略收益"
   },
   "last_attempt": {
-    "trade_date": "2026-11-25",
-    "fetched_at": "2026-12-05T09:52:34.431660+08:00",
+    "trade_date": "2026-10-23",
+    "fetched_at": "2026-12-05T18:49:28.532159+08:00",
     "status": "partial",
     "collection_status": "partial",
     "collection_failures": [
-      "market_coverage",
-      "market_turnover"
+      "broken",
+      "limit_down",
+      "limit_up",
+      "yesterday_pool"
     ]
   },
   "market_snapshot": {
