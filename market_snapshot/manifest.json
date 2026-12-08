@@ -1,11 +1,11 @@
 {
-  "trade_date": "2026-12-07",
-  "fetched_at": "2026-12-07T19:40:52.568384+08:00",
-  "records": 5582,
+  "trade_date": "2026-12-08",
+  "fetched_at": "2026-12-08T21:20:08.281669+08:00",
+  "records": 5583,
   "status": "available",
   "source": "新浪",
   "coverage_status": "code_coverage_matched",
-  "expected_count": 5582,
+  "expected_count": 5583,
   "all_market_verified": false,
   "note": "日线归档中的逐股实时快照；不保证报价日期及收盘时点。null是缺失，不是零。",
   "fields": [
@@ -368,7 +368,7 @@
     },
     {
       "file": "market_snapshot/part-056.json",
-      "records": 82,
+      "records": 83,
       "first_code": "301556",
       "last_code": "689009"
     }
