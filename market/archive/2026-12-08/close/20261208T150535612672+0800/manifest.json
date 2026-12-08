@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "universe": "cn_main_board",
+  "universe_label": "沪深主板A股",
+  "trade_date": "2026-12-08",
+  "session": "close",
+  "run_id": "20261208T150535612672+0800",
+  "fetched_at": "2026-12-08T15:05:35.612672+08:00",
+  "finished_at": "2026-12-08T15:05:48.345251+08:00",
+  "status": "complete",
+  "records": 3194,
+  "expected_count": 3194,
+  "coverage": {
+    "status": "matched",
+    "expected_count": 3194,
+    "observed_count": 3194,
+    "missing_codes": [],
+    "unexpected_codes": [],
+    "duplicate_codes": [],
+    "unavailable_rosters": []
+  },
+  "quality": {
+    "invalid_codes": [],
+    "stale_codes": [],
+    "suspended_codes": [
+      "002717",
+      "603213",
+      "603778"
+    ],
+    "missing_fields": {},
+    "required_fields": [
+      "最新价",
+      "昨收",
+      "今开",
+      "最高",
+      "最低",
+      "涨跌额",
+      "涨跌幅",
+      "成交量",
+      "成交额"
+    ],
+    "nullable_fields": [
+      "市净率",
+      "市盈率",
+      "总市值",
+      "换手率",
+      "流通市值"
+    ],
+    "issues": [
+      "估值等非必需字段缺失保留null；完整表示名单和必需行情字段通过本次校验，不代表独立审计。"
+    ]
+  },
+  "units": {
+    "成交量": "股",
+    "成交额": "元",
+    "总市值": "元",
+    "流通市值": "元",
+    "换手率": "%",
+    "涨跌幅": "%",
+    "最新价": "元/股"
+  },
+  "source_run_id": null,
+  "scope_adjusted_at": null,
+  "timing": null,
+  "coverage_ratio": null,
+  "files": {
+    "snapshot.json": {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/snapshot.json",
+      "sha256": "17e92317b679daf830418f44ba11d706b4f452ebe6ab06b25f157eebe2707813",
+      "bytes": 1792203
+    },
+    "quotes.csv": {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/quotes.csv",
+      "sha256": "f01861ef562dc4d0dc001f3a41712305afbcf45d531b21475da427948e7a2370",
+      "bytes": 497295
+    }
+  },
+  "chunks": [
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-001.csv",
+      "records": 100,
+      "sha256": "2568b4951585b7ba8afcc4b6dfd44a820fc15f292d5e149974571b63ff15e553"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-002.csv",
+      "records": 100,
+      "sha256": "51008b1ae53147ad255624e99fb63d87f60075191e278d9a63cb3e3fbff49a81"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-003.csv",
+      "records": 100,
+      "sha256": "2a5bd5808223c58c06e4a2ca079f60830ea497ab35f1d74be55c33f2b7d34f99"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-004.csv",
+      "records": 100,
+      "sha256": "e808d4b2d55bd80d437197255103954248ae7d39552acc380a47cbd866cbc440"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-005.csv",
+      "records": 100,
+      "sha256": "a9e8c7603dfc70d2a6a3eb744c5d7ca10685ac6aae9db7d758ea765fd1dc0cd2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-006.csv",
+      "records": 100,
+      "sha256": "20ca63b8c6b4d7d6d4f9090f8f24441713812428cc713cf5330b35405fb5e319"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-007.csv",
+      "records": 100,
+      "sha256": "4bb7514be4c39b087db82ebf735bdfe3e316085abed3ca4793cdeab93ad3d8d7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-008.csv",
+      "records": 100,
+      "sha256": "c8b5fd03d955688f189e2552b402a4912efae13716366f1f3e337a18fea8f378"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-009.csv",
+      "records": 100,
+      "sha256": "fa1ef4c8a4db766aba3b19a3c72ef419d7ebc02e6fc62bf71edbf7549cc815ed"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-010.csv",
+      "records": 100,
+      "sha256": "d234a3f3699462e29c0f0d6a3ccbb752269a2cc3625509f2328ec936731fed18"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-011.csv",
+      "records": 100,
+      "sha256": "0132868f944bae6ee3a303e4d5aa6550de133990fcb1e4899c73ecdd4b4027b5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-012.csv",
+      "records": 100,
+      "sha256": "5a85b643e5156018fbd440bf1ec6d0424db64c89064b18a34397ada54c7bf378"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-013.csv",
+      "records": 100,
+      "sha256": "1f91f3d15ae1e8d49e56b78b5eecb70a3fd84c05ff16af90350174ab0d6ca6bf"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-014.csv",
+      "records": 100,
+      "sha256": "008a04ff47e3202cd8a6b7d1e07cf58d8fba99d1160020ec1ddb4dd8027b189c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-015.csv",
+      "records": 100,
+      "sha256": "abae8eb9ddfb388f01df137cac08a82a7b7ccb2f563145a2bfaa11ffe55842d7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-016.csv",
+      "records": 100,
+      "sha256": "3186df81595c8c8303544ac3ee7b397ed2309a5403e6411eb8b7e2803d9b2783"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-017.csv",
+      "records": 100,
+      "sha256": "d8ed3e48f1f908f7192bd6e1edee79b6af68e911fa4dce829c01664a2a45efa3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-018.csv",
+      "records": 100,
+      "sha256": "dd5168308c38ca511105c7305e208240a6e3f480b1ef6df1bcb646e223728bd3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-019.csv",
+      "records": 100,
+      "sha256": "8981f00727fe73fb7464d4e5dbb168330ec0f748a9989f1e87e3adf88d33dc98"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-020.csv",
+      "records": 100,
+      "sha256": "7db27ae991f75f341f1547dd6e36541978ab54f639dae21a02ccf410baa17003"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-021.csv",
+      "records": 100,
+      "sha256": "2b5ebf3999696ec1a703decd6bb1799bb4f93b476df8e8291094d29339b1c45d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-022.csv",
+      "records": 100,
+      "sha256": "aa11c5893f1dc5e7839d5a3034d7590c7bf19e89b96fbdb67610011214cfef83"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-023.csv",
+      "records": 100,
+      "sha256": "fbe7267cf685baad38555978ba9dbe1bc9b996b8a16c58c470e0c823855b74b8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-024.csv",
+      "records": 100,
+      "sha256": "4a5bb4c302abf433b29d3778b194c10537487550d91a45a43d227e042a898e07"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-025.csv",
+      "records": 100,
+      "sha256": "98b5a438a452d27c72e45dc7e53dda8e3d197f1e57cd2f34c051f03271b18b53"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-026.csv",
+      "records": 100,
+      "sha256": "14b8a6a8641a753889fbbc5e8e6102a77df50c25b7d3d246b79a9145437b5913"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-027.csv",
+      "records": 100,
+      "sha256": "6d2a8d67aec91f9a71ad941b477f489d65e7f4031031c0a1c458a886d41da053"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-028.csv",
+      "records": 100,
+      "sha256": "67b68afdced1cb3077809dec011e245e897f405d99c70d638b38f2289a125491"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-029.csv",
+      "records": 100,
+      "sha256": "599eb4e6c7d5f28f56f0a703f9d5b4107a865178f056f4afe28b1c294f43bd9a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-030.csv",
+      "records": 100,
+      "sha256": "109ba4cdfe8cdf46d67890801a41722c367e9d15cfa35d49cad0995d6ed896e5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-031.csv",
+      "records": 100,
+      "sha256": "423c1b479eaa109d51d89d275ae9e2ddcf375d7c81c3cf1ba61baf635f77deb1"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/archive/2026-12-08/close/20261208T150535612672+0800/chunks/part-032.csv",
+      "records": 94,
+      "sha256": "344cfe944667be9519f19aecca20d65ce4788e4341443a6816d4b0df5a34429e"
+    }
+  ],
+  "reading_instructions": "先检查trade_date、session、status、coverage和quality。下载snapshot.json或quotes.csv读取全部股票；网页工具若截断，按chunks逐片读取并核对条数与SHA256。缺失/null不可当作零；partial不可称为完整快照。午盘与收盘独立保存。"
+}
