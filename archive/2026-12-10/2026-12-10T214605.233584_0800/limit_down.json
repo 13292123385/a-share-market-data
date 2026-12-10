@@ -1,0 +1,31 @@
+[
+  {
+    "code": "001255",
+    "name": "博菲电气",
+    "height": null,
+    "open": 31.68,
+    "high": 32.34,
+    "low": 27.62,
+    "close": 27.62,
+    "volume": 17034488.0,
+    "amount": 493126538.0,
+    "price_date": null,
+    "price_source": "实时快照估算，日期未独立验证",
+    "industry": "塑料",
+    "first_seal": null,
+    "last_seal": "105936",
+    "open_count": null,
+    "all_day_one_word": null,
+    "eligible_observation": false,
+    "execution_verified": false,
+    "missing_fields": [
+      "height",
+      "price_date",
+      "first_seal",
+      "open_count",
+      "entry_price",
+      "third_day_return",
+      "max_adverse_excursion"
+    ]
+  }
+]
