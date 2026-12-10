@@ -13,5 +13,4 @@
 单股按六位代码读取 stocks/CODE.json，例如 stocks/600000.json；全量为 market_quotes.json。
 
 ## 缺失
-- 首板后续跟踪存在历史名单或价格缺失，详见followup
 - 中证2000指定日期收盘值
