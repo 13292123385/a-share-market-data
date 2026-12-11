@@ -1,10 +1,10 @@
 # 腾讯云行情：GitHub中转手机读取入口
 
 本页由腾讯云采集结果自动生成，通过GitHub中转供联网读取。
-页面生成时间：2026-12-10T23:20:41.461441+08:00。这不是行情采集时间。
+页面生成时间：2026-12-11T11:36:17.651665+08:00。这不是行情采集时间。
 
-当前最新有效行情：**2026-12-10 收盘**；采集观察时间：2026-12-10T15:05:02.212213+08:00。
-运行号：20261210T191702056289+0800；完整性状态：complete。
+当前最新有效行情：**2026-12-11 午间**；采集观察时间：2026-12-11T11:36:17.538120+08:00。
+运行号：20261211T113502178056+0800-df76207de5；完整性状态：partial。
 以下摘要与单股链接属于这一轮归档；题材研究另有自己的日期和运行号。
 
 ## 一次读取摘要
@@ -13,67 +13,75 @@
 {
   "schema_version": 1,
   "access_path": "Tencent cloud collection -> GitHub relay -> ChatGPT",
-  "page_generated_at": "2026-12-10T23:20:41.461441+08:00",
+  "page_generated_at": "2026-12-11T11:36:17.651665+08:00",
   "latest_market": {
-    "trade_date": "2026-12-10",
-    "run_id": "20261210T191702056289+0800",
-    "session": "close",
-    "fetched_at": "2026-12-10T19:17:02.056289+08:00",
-    "as_of": "2026-12-10T15:05:02.212213+08:00",
-    "status": "complete",
-    "collection_status": "complete",
+    "trade_date": "2026-12-11",
+    "run_id": "20261211T113502178056+0800-df76207de5",
+    "session": "midday",
+    "as_of": "2026-12-11T11:36:17.538120+08:00",
+    "status": "partial",
+    "collection_status": "partial",
     "source_freshness": "逐股行情时间戳未全部独立核验；时间为采集观察时点",
     "all_market_verified": false,
-    "market_quote_rows": 5583,
-    "indices_available": 4,
+    "market_quote_rows": 5582,
+    "indices_available": 0,
     "expected_indices": 4,
     "market_scope": "沪深北A股全市场快照；以官方代码名单核对覆盖",
-    "pool_scope": "沪深主板非ST研究池；排除科创、创业和北交所，不代表全A股涨停总数",
-    "stream": "close",
+    "pool_scope": "上游股票池返回范围，未额外套用主板非ST研究筛选；完整性仍待核验",
+    "stream": "midday",
     "code_coverage": {
-      "status": "code_coverage_matched",
+      "status": "differences_found",
       "expected_count": 5583,
-      "observed_count": 5583,
+      "observed_count": 5582,
       "all_market_verified": false,
-      "missing_codes": [],
-      "missing_codes_count": 0,
+      "missing_codes": [
+        "689009"
+      ],
+      "missing_codes_count": 1,
       "missing_codes_summary_truncated": false
     },
-    "missing_data": [],
-    "missing_data_count": 0,
+    "missing_data": [
+      "全市场批量快照及股票池缺少逐行独立行情时间戳，少量已验证补采不能代表全部行情时效",
+      "上证指数带日期和上午时间戳的指数报价",
+      "深证成指带日期和上午时间戳的指数报价",
+      "创业板指带日期和上午时间戳的指数报价",
+      "中证2000带日期和上午时间戳的指数报价",
+      "全市场代码覆盖未与完整官方名单匹配"
+    ],
+    "missing_data_count": 6,
     "missing_data_summary_truncated": false,
     "market_estimates": {
-      "records": 5583,
-      "up": 4671,
-      "down": 786,
-      "flat": 126,
-      "turnover_yuan": 1678654272211.0,
-      "source": "新浪",
-      "scope": "沪深北候选范围（以官方名单核验结果为准）"
+      "records": 5582,
+      "up": 1484,
+      "down": 3898,
+      "flat": 200,
+      "known_turnover_yuan": 981571392836.0,
+      "timestamp_verified_rows": 0,
+      "timestamp_unavailable_rows": 5582
     },
-    "archive_url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-10/20261210T191702056289%2B0800/",
-    "stock_url_template": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-10/20261210T191702056289%2B0800/stocks/CODE.json"
+    "archive_url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/midday/2026-12-11/20261211T113502178056%2B0800-df76207de5/",
+    "stock_url_template": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/midday/2026-12-11/20261211T113502178056%2B0800-df76207de5/stocks/CODE.json"
   },
   "example_stock": {
     "code": "600000",
     "availability": "available",
-    "trade_date": "2026-12-10",
-    "session": "close",
-    "run_id": "20261210T191702056289+0800",
+    "trade_date": "2026-12-11",
+    "session": "midday",
+    "run_id": "20261211T113502178056+0800-df76207de5",
     "quote": {
       "code": "600000",
       "name": "浦发银行",
-      "last": 10.27,
-      "open": 10.34,
-      "high": 10.35,
-      "low": 10.19,
-      "change_pct": -0.484,
-      "amount_yuan": 577398790.0,
+      "last": 10.33,
+      "open": 10.42,
+      "high_so_far": 10.42,
+      "low_so_far": 10.24,
+      "change_pct": 0.584,
+      "amount_yuan_so_far": 256768305.0,
       "provider_timestamp": null,
-      "quote_date": null,
-      "date_verification": "not_independently_verified"
+      "date_verification": "provider_timestamp_unavailable",
+      "midday_timestamp_verified": false
     },
-    "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-10/20261210T191702056289%2B0800/stocks/600000.json"
+    "url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/midday/2026-12-11/20261211T113502178056%2B0800-df76207de5/stocks/600000.json"
   },
   "themes": {
     "trade_date": "2026-12-10",
@@ -127,12 +135,12 @@
 
 ## 按问题读取完整原文
 
-- [本轮完整行情摘要](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-10/20261210T191702056289%2B0800/latest.json)；[行情说明](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-10/20261210T191702056289%2B0800/latest.md)。
-- 其他股票使用六位代码替换 CODE：https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-10/20261210T191702056289%2B0800/stocks/CODE.json
-- [代码覆盖与缺失股票](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-10/20261210T191702056289%2B0800/market_coverage.json)；[指数](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-10/20261210T191702056289%2B0800/indices.json)。
-- [涨停池](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-10/20261210T191702056289%2B0800/limit_up.json)；[炸板池](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-10/20261210T191702056289%2B0800/broken.json)；[跌停池](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-10/20261210T191702056289%2B0800/limit_down.json)。
-- [首板候选](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-10/20261210T191702056289%2B0800/first_board_candidates.json)；[后续跟踪](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-10/20261210T191702056289%2B0800/followup.json)；[晋级观察](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-10/20261210T191702056289%2B0800/promotion.json)。
-- 全市场逐股表：https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-10/20261210T191702056289%2B0800/market_quotes.json。该文件较大，问个股优先读取单股文件。
+- [本轮完整行情摘要](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/midday/2026-12-11/20261211T113502178056%2B0800-df76207de5/latest.json)；[行情说明](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/midday/2026-12-11/20261211T113502178056%2B0800-df76207de5/latest.md)。
+- 其他股票使用六位代码替换 CODE：https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/midday/2026-12-11/20261211T113502178056%2B0800-df76207de5/stocks/CODE.json
+- [代码覆盖与缺失股票](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/midday/2026-12-11/20261211T113502178056%2B0800-df76207de5/market_coverage.json)；[指数](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/midday/2026-12-11/20261211T113502178056%2B0800-df76207de5/indices.json)。
+- [涨停池](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/midday/2026-12-11/20261211T113502178056%2B0800-df76207de5/limit_up.json)；[炸板池](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/midday/2026-12-11/20261211T113502178056%2B0800-df76207de5/broken.json)；[跌停池](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/midday/2026-12-11/20261211T113502178056%2B0800-df76207de5/limit_down.json)。
+- [首板候选](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/midday/2026-12-11/20261211T113502178056%2B0800-df76207de5/first_board_candidates.json)；[后续跟踪](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/midday/2026-12-11/20261211T113502178056%2B0800-df76207de5/followup.json)；[晋级观察](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/midday/2026-12-11/20261211T113502178056%2B0800-df76207de5/promotion.json)。
+- 全市场逐股表：https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/midday/2026-12-11/20261211T113502178056%2B0800-df76207de5/market_quotes.json。该文件较大，问个股优先读取单股文件。
 - [题材评分与核心股：2026-12-10](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/research-v2/2026-12-10/20261210T212114-b67bd4451fc94906be36cc9706a5c9f4/latest.json)；[说明](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/research-v2/2026-12-10/20261210T212114-b67bd4451fc94906be36cc9706a5c9f4/latest.md)。
 - [长期跟踪与题材关联：2026-12-10](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/lifecycle/2026-12-10/20261210T212001-09bf29132a6f47ca9ab71b5aff0e9d16/latest.json)；[说明](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/lifecycle/2026-12-10/20261210T212001-09bf29132a6f47ca9ab71b5aff0e9d16/latest.md)。
 
