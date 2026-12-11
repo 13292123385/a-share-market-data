@@ -1,14 +1,11 @@
 {
   "trade_date": "2026-12-11",
-  "published_at": "2026-12-11T18:28:58.371131+08:00",
-  "fetched_at": "2026-12-11T18:19:57.864511+08:00",
-  "collection_status": "partial",
-  "status": "partial",
-  "research_status": "limited",
-  "missing_data": [
-    "首板后续跟踪存在历史名单或价格缺失，详见followup",
-    "中证2000指定日期收盘值"
-  ],
+  "published_at": "2026-12-11T20:13:01.745586+08:00",
+  "fetched_at": "2026-12-11T20:10:37.388546+08:00",
+  "collection_status": "complete",
+  "status": "complete",
+  "research_status": "available",
+  "missing_data": [],
   "verified": {
     "mainboard_limit_up_count": 53,
     "mainboard_height": 5.0,
@@ -21,12 +18,13 @@
       {
         "name": "上证指数",
         "symbol": "sh000001",
-        "date": "2026-12-11T00:00:00.000",
+        "date": "2026-12-11",
         "open": 3616.7,
         "close": 3629.1,
         "high": 3634.02,
         "low": 3604.43,
-        "amount": 558403534.0
+        "volume": 558403534,
+        "amount": 851878483470.5
       },
       {
         "name": "深证成指",
@@ -47,6 +45,14 @@
         "high": 2341.09,
         "low": 2262.48,
         "amount": 165702715.0
+      },
+      {
+        "name": "中证2000",
+        "symbol": "csi932000",
+        "date": "2026-12-11T00:00:00.000",
+        "close": 2597.74,
+        "source": "中证指数官网",
+        "index_code": "932000"
       }
     ]
   },
@@ -71,36 +77,21 @@
   "note": "公开行情研究数据；不含私有代码、账户信息或真实策略收益。先核对trade_date和缺失项目。",
   "followup": {
     "rows": 76,
-    "prices_available": 64,
+    "prices_available": 76,
     "missing_archive_dates": [],
-    "missing_price_codes": [
-      "603203",
-      "603320",
-      "603324",
-      "603357",
-      "603370",
-      "603418",
-      "603890",
-      "603929",
-      "603955",
-      "605179",
-      "605366",
-      "605577"
-    ],
+    "missing_price_codes": [],
     "note": "按交易日追踪首板后第1/2个交易日，不推断成交或策略收益"
   },
   "last_attempt": {
     "trade_date": "2026-12-11",
-    "fetched_at": "2026-12-11T18:19:57.864511+08:00",
-    "status": "partial",
-    "collection_status": "partial",
-    "collection_failures": [
-      "indices"
-    ]
+    "fetched_at": "2026-12-11T20:10:37.388546+08:00",
+    "status": "complete",
+    "collection_status": "complete",
+    "collection_failures": []
   },
   "market_snapshot": {
     "trade_date": "2026-12-11",
-    "fetched_at": "2026-12-11T18:19:57.864511+08:00",
+    "fetched_at": "2026-12-11T20:10:37.388546+08:00",
     "records": 5583,
     "status": "available",
     "source": "新浪",
