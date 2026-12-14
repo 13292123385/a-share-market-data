@@ -1,11 +1,11 @@
 {
-  "trade_date": "2026-12-11",
-  "fetched_at": "2026-12-11T20:10:37.388546+08:00",
-  "records": 5583,
+  "trade_date": "2026-12-14",
+  "fetched_at": "2026-12-14T21:06:50.578406+08:00",
+  "records": 5582,
   "status": "available",
   "source": "新浪",
   "coverage_status": "code_coverage_matched",
-  "expected_count": 5583,
+  "expected_count": 5582,
   "all_market_verified": false,
   "note": "日线归档中的逐股实时快照；不保证报价日期及收盘时点。null是缺失，不是零。",
   "fields": [
@@ -268,108 +268,108 @@
       "file": "market_snapshot/part-039.json",
       "records": 100,
       "first_code": "002634",
-      "last_code": "002743"
+      "last_code": "002745"
     },
     {
       "file": "market_snapshot/part-040.json",
       "records": 100,
-      "first_code": "002745",
-      "last_code": "002859"
+      "first_code": "002746",
+      "last_code": "002860"
     },
     {
       "file": "market_snapshot/part-041.json",
       "records": 100,
-      "first_code": "002860",
-      "last_code": "002969"
+      "first_code": "002861",
+      "last_code": "002970"
     },
     {
       "file": "market_snapshot/part-042.json",
       "records": 100,
-      "first_code": "002970",
-      "last_code": "300033"
+      "first_code": "002971",
+      "last_code": "300034"
     },
     {
       "file": "market_snapshot/part-043.json",
       "records": 100,
-      "first_code": "300034",
-      "last_code": "300143"
+      "first_code": "300035",
+      "last_code": "300144"
     },
     {
       "file": "market_snapshot/part-044.json",
       "records": 100,
-      "first_code": "300144",
-      "last_code": "300249"
+      "first_code": "300145",
+      "last_code": "300250"
     },
     {
       "file": "market_snapshot/part-045.json",
       "records": 100,
-      "first_code": "300250",
-      "last_code": "300363"
+      "first_code": "300251",
+      "last_code": "300364"
     },
     {
       "file": "market_snapshot/part-046.json",
       "records": 100,
-      "first_code": "300364",
-      "last_code": "300469"
+      "first_code": "300365",
+      "last_code": "300470"
     },
     {
       "file": "market_snapshot/part-047.json",
       "records": 100,
-      "first_code": "300470",
-      "last_code": "300573"
+      "first_code": "300471",
+      "last_code": "300575"
     },
     {
       "file": "market_snapshot/part-048.json",
       "records": 100,
-      "first_code": "300575",
-      "last_code": "300676"
+      "first_code": "300576",
+      "last_code": "300677"
     },
     {
       "file": "market_snapshot/part-049.json",
       "records": 100,
-      "first_code": "300677",
-      "last_code": "300784"
+      "first_code": "300678",
+      "last_code": "300785"
     },
     {
       "file": "market_snapshot/part-050.json",
       "records": 100,
-      "first_code": "300785",
-      "last_code": "300887"
+      "first_code": "300786",
+      "last_code": "300888"
     },
     {
       "file": "market_snapshot/part-051.json",
       "records": 100,
-      "first_code": "300888",
-      "last_code": "300993"
+      "first_code": "300889",
+      "last_code": "300994"
     },
     {
       "file": "market_snapshot/part-052.json",
       "records": 100,
-      "first_code": "300994",
-      "last_code": "301101"
+      "first_code": "300995",
+      "last_code": "301102"
     },
     {
       "file": "market_snapshot/part-053.json",
       "records": 100,
-      "first_code": "301102",
-      "last_code": "301220"
+      "first_code": "301103",
+      "last_code": "301221"
     },
     {
       "file": "market_snapshot/part-054.json",
       "records": 100,
-      "first_code": "301221",
-      "last_code": "301345"
+      "first_code": "301222",
+      "last_code": "301348"
     },
     {
       "file": "market_snapshot/part-055.json",
       "records": 100,
-      "first_code": "301348",
-      "last_code": "301555"
+      "first_code": "301349",
+      "last_code": "301556"
     },
     {
       "file": "market_snapshot/part-056.json",
-      "records": 83,
-      "first_code": "301556",
+      "records": 82,
+      "first_code": "301557",
       "last_code": "689009"
     }
   ]
