@@ -1,13 +1,11 @@
 {
   "trade_date": "2026-12-14",
-  "published_at": "2026-12-14T21:15:11.141863+08:00",
-  "fetched_at": "2026-12-14T21:06:50.578406+08:00",
+  "published_at": "2026-12-14T21:19:17.572291+08:00",
+  "fetched_at": "2026-12-14T21:16:26.304374+08:00",
   "collection_status": "complete",
-  "status": "complete_with_limitations",
-  "research_status": "limited",
-  "missing_data": [
-    "首板后续跟踪存在历史名单或价格缺失，详见followup"
-  ],
+  "status": "complete",
+  "research_status": "available",
+  "missing_data": [],
   "verified": {
     "mainboard_limit_up_count": 46,
     "mainboard_height": 6.0,
@@ -20,46 +18,40 @@
       {
         "name": "上证指数",
         "symbol": "sh000001",
-        "date": "2026-12-14",
+        "date": "2026-12-14T00:00:00.000",
         "open": 3630.06,
         "close": 3632.59,
         "high": 3648.41,
         "low": 3622.7,
-        "volume": 517912118,
-        "amount": 714433498461.6
+        "amount": 517912118.0
       },
       {
         "name": "深证成指",
         "symbol": "sz399001",
-        "date": "2026-12-14",
+        "date": "2026-12-14T00:00:00.000",
         "open": 10753.41,
         "close": 10748.88,
         "high": 10859.45,
         "low": 10681.53,
-        "volume": 584412734,
-        "amount": 775112689866.74
+        "amount": 584412734.0
       },
       {
         "name": "创业板指",
         "symbol": "sz399006",
-        "date": "2026-12-14",
+        "date": "2026-12-14T00:00:00.000",
         "open": 2333.09,
         "close": 2322.64,
         "high": 2352.91,
         "low": 2303.17,
-        "volume": 161471360,
-        "amount": 336521891522.19
+        "amount": 153803795.0
       },
       {
         "name": "中证2000",
         "symbol": "csi932000",
-        "date": "2026-12-14",
-        "open": 2620.12,
+        "date": "2026-12-14T00:00:00.000",
         "close": 2622.41,
-        "high": 2643.89,
-        "low": 2595.75,
-        "volume": 294750938,
-        "amount": 311098819084.0
+        "source": "中证指数官网",
+        "index_code": "932000"
       }
     ]
   },
@@ -84,36 +76,21 @@
   "note": "公开行情研究数据；不含私有代码、账户信息或真实策略收益。先核对trade_date和缺失项目。",
   "followup": {
     "rows": 80,
-    "prices_available": 66,
+    "prices_available": 80,
     "missing_archive_dates": [],
-    "missing_price_codes": [
-      "603112",
-      "603166",
-      "603185",
-      "603191",
-      "603324",
-      "603696",
-      "603755",
-      "603890",
-      "603991",
-      "605011",
-      "605179",
-      "605258",
-      "605378",
-      "605577"
-    ],
+    "missing_price_codes": [],
     "note": "按交易日追踪首板后第1/2个交易日，不推断成交或策略收益"
   },
   "last_attempt": {
     "trade_date": "2026-12-14",
-    "fetched_at": "2026-12-14T21:06:50.578406+08:00",
-    "status": "complete_with_limitations",
+    "fetched_at": "2026-12-14T21:16:26.304374+08:00",
+    "status": "complete",
     "collection_status": "complete",
     "collection_failures": []
   },
   "market_snapshot": {
     "trade_date": "2026-12-14",
-    "fetched_at": "2026-12-14T21:06:50.578406+08:00",
+    "fetched_at": "2026-12-14T21:16:26.304374+08:00",
     "records": 5582,
     "status": "available",
     "source": "新浪",
