@@ -146,9 +146,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-15",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-15",
+      "open": 31.3,
+      "high": 32.5,
+      "low": 31.0,
+      "close": 31.4,
+      "volume": 4933400.0,
+      "amount": 156117400.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "601633",
@@ -417,9 +426,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-15",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-15",
+      "open": 19.18,
+      "high": 19.5,
+      "low": 18.29,
+      "close": 19.16,
+      "volume": 8044600.0,
+      "amount": 151195000.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "600223",
@@ -1128,9 +1146,18 @@
     "sessions_since_first": 2,
     "observation_date": "2026-12-15",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-15",
+      "open": 17.25,
+      "high": 18.29,
+      "low": 16.75,
+      "close": 17.41,
+      "volume": 20693400.0,
+      "amount": 360818800.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "000521",
@@ -1219,9 +1246,18 @@
     "sessions_since_first": 2,
     "observation_date": "2026-12-15",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-15",
+      "open": 38.07,
+      "high": 40.4,
+      "low": 36.81,
+      "close": 39.68,
+      "volume": 7432600.0,
+      "amount": 287984100.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "603991",
