@@ -1,6 +1,6 @@
 {
   "trade_date": "2026-12-17",
-  "published_at": "2026-12-17T21:16:16.398715+08:00",
+  "published_at": "2026-12-17T22:08:30.693485+08:00",
   "fetched_at": "2026-12-17T21:08:00.518438+08:00",
   "collection_status": "partial",
   "status": "partial",
@@ -85,11 +85,13 @@
   },
   "last_attempt": {
     "trade_date": "2026-12-17",
-    "fetched_at": "2026-12-17T21:08:00.518438+08:00",
+    "fetched_at": "2026-12-17T22:03:57.646328+08:00",
     "status": "partial",
     "collection_status": "partial",
     "collection_failures": [
-      "market_coverage"
+      "limit_down",
+      "market_coverage",
+      "yesterday_pool"
     ]
   },
   "market_snapshot": {
