@@ -1,7 +1,7 @@
 # 腾讯云行情：GitHub中转手机读取入口
 
 本页由腾讯云采集结果自动生成，通过GitHub中转供联网读取。
-页面生成时间：2026-12-17T19:21:47.593329+08:00。这不是行情采集时间。
+页面生成时间：2026-12-17T21:30:56.599179+08:00。这不是行情采集时间。
 
 当前最新有效行情：**2026-12-17 收盘**；采集观察时间：2026-12-17T15:05:01.323090+08:00。
 运行号：20261217T191701182841+0800；完整性状态：complete。
@@ -13,7 +13,7 @@
 {
   "schema_version": 1,
   "access_path": "Tencent cloud collection -> GitHub relay -> ChatGPT",
-  "page_generated_at": "2026-12-17T19:21:47.593329+08:00",
+  "page_generated_at": "2026-12-17T21:30:56.599179+08:00",
   "latest_market": {
     "trade_date": "2026-12-17",
     "run_id": "20261217T191701182841+0800",
@@ -77,10 +77,10 @@
   },
   "themes": {
     "trade_date": "2026-12-17",
-    "run_id": "20261217T182602-a5658cefe2f24e86947853d605f7f02c",
+    "run_id": "20261217T212943-665d70ec3b4447019b66baf98c9de2cb",
     "status": "partial_research",
     "ranking_scope": "dated_partial_active_associations",
-    "observed_at": "2026-12-17T18:26:02+08:00",
+    "observed_at": "2026-12-17T21:29:43+08:00",
     "strength_definition": "0–100的样本观察活跃度，不是已独立核验的正式全市场题材强度。",
     "formal_full_market_strength_available": false,
     "missing_data": [
@@ -120,7 +120,7 @@
       },
       "C": null
     },
-    "archive_url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/research-v2/2026-12-17/20261217T182602-a5658cefe2f24e86947853d605f7f02c/"
+    "archive_url": "https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/research-v2/2026-12-17/20261217T212943-665d70ec3b4447019b66baf98c9de2cb/"
   }
 }
 ```
@@ -133,8 +133,8 @@
 - [涨停池](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-17/20261217T191701182841%2B0800/limit_up.json)；[炸板池](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-17/20261217T191701182841%2B0800/broken.json)；[跌停池](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-17/20261217T191701182841%2B0800/limit_down.json)。
 - [首板候选](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-17/20261217T191701182841%2B0800/first_board_candidates.json)；[后续跟踪](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-17/20261217T191701182841%2B0800/followup.json)；[晋级观察](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-17/20261217T191701182841%2B0800/promotion.json)。
 - 全市场逐股表：https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-17/20261217T191701182841%2B0800/market_quotes.json。该文件较大，问个股优先读取单股文件。
-- [题材评分与核心股：2026-12-17](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/research-v2/2026-12-17/20261217T182602-a5658cefe2f24e86947853d605f7f02c/latest.json)；[说明](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/research-v2/2026-12-17/20261217T182602-a5658cefe2f24e86947853d605f7f02c/latest.md)。
-- [长期跟踪与题材关联：2026-12-17](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/lifecycle/2026-12-17/20261217T182218-14c7d5f1f47e4940a39ac6dda750ae86/latest.json)；[说明](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/lifecycle/2026-12-17/20261217T182218-14c7d5f1f47e4940a39ac6dda750ae86/latest.md)。
+- [题材评分与核心股：2026-12-17](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/research-v2/2026-12-17/20261217T212943-665d70ec3b4447019b66baf98c9de2cb/latest.json)；[说明](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/research-v2/2026-12-17/20261217T212943-665d70ec3b4447019b66baf98c9de2cb/latest.md)。
+- [长期跟踪与题材关联：2026-12-17](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/lifecycle/2026-12-17/20261217T212813-04d919efe6b44c7e819ba63bfbb81e9d/latest.json)；[说明](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/lifecycle/2026-12-17/20261217T212813-04d919efe6b44c7e819ba63bfbb81e9d/latest.md)。
 
 ## 读取规则
 
