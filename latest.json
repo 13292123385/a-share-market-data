@@ -1,13 +1,11 @@
 {
   "trade_date": "2026-12-18",
-  "published_at": "2026-12-18T17:52:17.085824+08:00",
-  "fetched_at": "2026-12-18T17:43:46.516823+08:00",
-  "collection_status": "partial",
-  "status": "partial",
-  "research_status": "limited",
-  "missing_data": [
-    "中证2000指定日期收盘值"
-  ],
+  "published_at": "2026-12-18T21:45:13.552006+08:00",
+  "fetched_at": "2026-12-18T21:43:12.685317+08:00",
+  "collection_status": "complete",
+  "status": "complete",
+  "research_status": "available",
+  "missing_data": [],
   "verified": {
     "mainboard_limit_up_count": 46,
     "mainboard_height": 3.0,
@@ -46,6 +44,14 @@
         "high": 2397.76,
         "low": 2330.01,
         "amount": 147500711.0
+      },
+      {
+        "name": "中证2000",
+        "symbol": "csi932000",
+        "date": "2026-12-18T00:00:00.000",
+        "close": 2592.21,
+        "source": "中证指数官网",
+        "index_code": "932000"
       }
     ]
   },
@@ -77,16 +83,14 @@
   },
   "last_attempt": {
     "trade_date": "2026-12-18",
-    "fetched_at": "2026-12-18T17:43:46.516823+08:00",
-    "status": "partial",
-    "collection_status": "partial",
-    "collection_failures": [
-      "indices"
-    ]
+    "fetched_at": "2026-12-18T21:43:12.685317+08:00",
+    "status": "complete",
+    "collection_status": "complete",
+    "collection_failures": []
   },
   "market_snapshot": {
     "trade_date": "2026-12-18",
-    "fetched_at": "2026-12-18T17:43:46.516823+08:00",
+    "fetched_at": "2026-12-18T21:43:12.685317+08:00",
     "records": 5583,
     "status": "available",
     "source": "新浪",
