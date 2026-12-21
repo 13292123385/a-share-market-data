@@ -1,7 +1,7 @@
 # 沪深主板A股午盘快照
 
-交易日：2026-12-10；状态：complete；股票数：3194/3194。
-采集：2026-12-10T11:48:49.384255+08:00；完成：2026-12-10T11:49:08.496480+08:00。
+交易日：2026-12-21；状态：complete；股票数：3193/3193。
+采集：2026-12-21T11:56:24.395525+08:00；完成：2026-12-21T11:56:56.538824+08:00。
 
 [完整性清单](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/midday/latest.json) · [全部股票CSV](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/midday/quotes.csv) · [全部股票JSON](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/midday/snapshot.json)
 
@@ -40,4 +40,4 @@
 - [29（100只）](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/midday/chunks/part-029.csv)
 - [30（100只）](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/midday/chunks/part-030.csv)
 - [31（100只）](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/midday/chunks/part-031.csv)
-- [32（94只）](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/midday/chunks/part-032.csv)
+- [32（93只）](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/midday/chunks/part-032.csv)
