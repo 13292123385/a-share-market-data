@@ -66,9 +66,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 29.29,
+      "high": 29.29,
+      "low": 27.29,
+      "close": 29.29,
+      "volume": 24596300.0,
+      "amount": 711615000.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "003029",
@@ -97,9 +106,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 9.48,
+      "high": 9.5,
+      "low": 8.89,
+      "close": 9.2,
+      "volume": 471230200.0,
+      "amount": 4338308700.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "600650",
@@ -128,9 +146,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 36.0,
+      "high": 38.93,
+      "low": 36.0,
+      "close": 36.76,
+      "volume": 40236000.0,
+      "amount": 1508405300.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "002878",
@@ -159,9 +186,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 24.0,
+      "high": 24.48,
+      "low": 20.71,
+      "close": 20.71,
+      "volume": 55215800.0,
+      "amount": 1202907600.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "001326",
@@ -250,9 +286,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 33.49,
+      "high": 35.77,
+      "low": 33.11,
+      "close": 35.4,
+      "volume": 16381900.0,
+      "amount": 580495800.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "603171",
@@ -261,9 +306,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 42.84,
+      "high": 42.98,
+      "low": 41.01,
+      "close": 41.71,
+      "volume": 15122700.0,
+      "amount": 633404700.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "002238",
@@ -292,9 +346,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 34.11,
+      "high": 36.42,
+      "low": 32.8,
+      "close": 36.42,
+      "volume": 24986200.0,
+      "amount": 885614600.0000001,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "600536",
@@ -323,9 +386,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 9.17,
+      "high": 9.32,
+      "low": 8.51,
+      "close": 8.51,
+      "volume": 312794800.0,
+      "amount": 2733802600.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "605398",
@@ -334,9 +406,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 24.18,
+      "high": 24.36,
+      "low": 22.0,
+      "close": 22.23,
+      "volume": 8994400.0,
+      "amount": 204849500.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "603108",
@@ -345,9 +426,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 8.05,
+      "high": 8.13,
+      "low": 7.69,
+      "close": 7.75,
+      "volume": 33214800.0,
+      "amount": 260203800.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "002439",
@@ -436,9 +526,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 71.08,
+      "high": 74.78,
+      "low": 70.01,
+      "close": 71.78,
+      "volume": 35803800.0,
+      "amount": 2612802200.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "601595",
@@ -447,9 +546,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 30.8,
+      "high": 31.1,
+      "low": 28.86,
+      "close": 28.89,
+      "volume": 21158000.0,
+      "amount": 632736700.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "600165",
@@ -478,9 +586,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 69.26,
+      "high": 69.88,
+      "low": 62.94,
+      "close": 63.2,
+      "volume": 7541800.0,
+      "amount": 500921200.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "605186",
@@ -489,9 +606,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 22.21,
+      "high": 22.47,
+      "low": 21.12,
+      "close": 21.29,
+      "volume": 4920800.0,
+      "amount": 105791200.00000001,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "003004",
@@ -500,9 +626,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 44.0,
+      "high": 44.4,
+      "low": 40.4,
+      "close": 40.51,
+      "volume": 5589400.0,
+      "amount": 235474800.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "603895",
@@ -511,9 +646,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 27.28,
+      "high": 27.65,
+      "low": 26.55,
+      "close": 26.75,
+      "volume": 3495600.0,
+      "amount": 94943900.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "603293",
@@ -522,9 +666,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 30.85,
+      "high": 33.96,
+      "low": 30.39,
+      "close": 33.96,
+      "volume": 9465600.0,
+      "amount": 303421200.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "002903",
@@ -593,9 +746,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 15.53,
+      "high": 15.68,
+      "low": 14.04,
+      "close": 14.1,
+      "volume": 18653400.0,
+      "amount": 270386300.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "603712",
@@ -604,9 +766,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 12.84,
+      "high": 13.82,
+      "low": 12.84,
+      "close": 13.82,
+      "volume": 76287400.0,
+      "amount": 1034447100.0000001,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "002506",
@@ -635,9 +806,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 17.87,
+      "high": 18.2,
+      "low": 16.63,
+      "close": 16.85,
+      "volume": 35242100.0,
+      "amount": 605598600.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "605488",
@@ -646,9 +826,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 57.0,
+      "high": 57.88,
+      "low": 53.79,
+      "close": 53.96,
+      "volume": 42809600.0,
+      "amount": 2377050600.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "603777",
@@ -657,9 +846,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 13.59,
+      "high": 14.51,
+      "low": 13.3,
+      "close": 14.51,
+      "volume": 26371900.0,
+      "amount": 372243800.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "603039",
@@ -668,9 +866,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 35.68,
+      "high": 35.99,
+      "low": 34.14,
+      "close": 35.25,
+      "volume": 23573500.0,
+      "amount": 827130200.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "002021",
@@ -739,9 +946,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 27.38,
+      "high": 29.47,
+      "low": 27.38,
+      "close": 28.31,
+      "volume": 25023400.0,
+      "amount": 711925100.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "002131",
@@ -810,9 +1026,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 7.66,
+      "high": 8.08,
+      "low": 7.53,
+      "close": 7.7,
+      "volume": 49802700.0,
+      "amount": 386192400.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "600391",
@@ -841,9 +1066,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 5.6,
+      "high": 5.61,
+      "low": 5.25,
+      "close": 5.27,
+      "volume": 38967700.0,
+      "amount": 208914400.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "000736",
@@ -1032,9 +1266,18 @@
     "sessions_since_first": 1,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 9.8,
+      "high": 10.54,
+      "low": 9.72,
+      "close": 9.92,
+      "volume": 43695700.0,
+      "amount": 443266300.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "603069",
@@ -1043,9 +1286,18 @@
     "sessions_since_first": 2,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 11.96,
+      "high": 13.37,
+      "low": 11.55,
+      "close": 13.37,
+      "volume": 33204400.0,
+      "amount": 419619100.00000006,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "000796",
@@ -1134,9 +1386,18 @@
     "sessions_since_first": 2,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 11.4,
+      "high": 12.66,
+      "low": 11.13,
+      "close": 12.22,
+      "volume": 33894300.0,
+      "amount": 404385300.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "002255",
@@ -1185,9 +1446,18 @@
     "sessions_since_first": 2,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 5.03,
+      "high": 5.13,
+      "low": 4.69,
+      "close": 4.78,
+      "volume": 51835200.0,
+      "amount": 249639800.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "603163",
@@ -1196,9 +1466,18 @@
     "sessions_since_first": 2,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 61.71,
+      "high": 61.82,
+      "low": 59.31,
+      "close": 60.08,
+      "volume": 5223300.0,
+      "amount": 315506600.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "002031",
@@ -1227,9 +1506,18 @@
     "sessions_since_first": 2,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 18.65,
+      "high": 18.81,
+      "low": 17.97,
+      "close": 18.37,
+      "volume": 13942300.0,
+      "amount": 255197100.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "002248",
@@ -1369,9 +1657,18 @@
     "sessions_since_first": 2,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 31.16,
+      "high": 32.01,
+      "low": 30.21,
+      "close": 31.3,
+      "volume": 5218200.0,
+      "amount": 163119000.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "000955",
@@ -1520,9 +1817,18 @@
     "sessions_since_first": 2,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 2.59,
+      "high": 2.59,
+      "low": 2.47,
+      "close": 2.49,
+      "volume": 95016200.0,
+      "amount": 237763000.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "600396",
@@ -1551,9 +1857,18 @@
     "sessions_since_first": 2,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 8.03,
+      "high": 8.64,
+      "low": 7.56,
+      "close": 7.61,
+      "volume": 103692300.0,
+      "amount": 820701500.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "002642",
@@ -1602,9 +1917,18 @@
     "sessions_since_first": 2,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 13.86,
+      "high": 15.25,
+      "low": 13.51,
+      "close": 13.72,
+      "volume": 49110500.0,
+      "amount": 708292500.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "603690",
@@ -1613,9 +1937,18 @@
     "sessions_since_first": 2,
     "observation_date": "2026-12-22",
     "original_eligible_observation": true,
-    "status": "missing_price",
+    "status": "price_available",
     "execution_verified": false,
-    "price": null
+    "price": {
+      "date": "2026-12-22",
+      "open": 21.07,
+      "high": 21.66,
+      "low": 20.35,
+      "close": 20.54,
+      "volume": 49583800.0,
+      "amount": 1039935900.0,
+      "source": "AKShare / 腾讯"
+    }
   },
   {
     "code": "000635",
