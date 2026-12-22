@@ -1,6 +1,6 @@
 # 腾讯云行情GitHub中转统一入口
 
-转接页面生成时间：2026-12-22T18:32:48.445148+08:00（不是行情采集时间）
+转接页面生成时间：2026-12-22T21:22:29.812706+08:00（不是行情采集时间）
 手机普通ChatGPT优先读取 [一次读取入口](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/START_HERE.md)。
 先核对下表各自交易日。午间、收盘和研究时点独立；缺失不补零。
 当前最新有效行情：2026-12-22 close；采集观察时间：2026-12-22T15:05:01.895718+08:00；运行号：20261222T150501895718+0800；状态：partial。
@@ -10,8 +10,8 @@
 |---|---|---|---|
 | [close](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-22/20261222T150501895718%2B0800/latest.md) | 2026-12-22 | 2026-12-22T15:05:01.895718+08:00 | partial |
 | [midday](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/midday/2026-12-22/20261222T120501957122%2B0800-4e1b8e21f0/latest.md) | 2026-12-22 | 2026-12-22T12:07:12.918940+08:00 | partial |
-| [lifecycle](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/lifecycle/2026-12-22/20261222T182429-ee10da582d2f4128b2596e11ec406a71/latest.md) | 2026-12-22 | 2026-12-22T18:27:49.274782+08:00 | partial |
-| [research-v2](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/research-v2/2026-12-22/20261222T182817-8596f5c61a114444a041eca832653247/latest.md) | 2026-12-22 | 2026-12-22T18:28:17+08:00 | partial_research |
+| [lifecycle](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/lifecycle/2026-12-22/20261222T212002-f5192e55a27f4f9598878a9d1160129f/latest.md) | 2026-12-22 | 2026-12-22T21:20:52.981123+08:00 | partial |
+| [research-v2](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/research-v2/2026-12-22/20261222T212121-424ae8c7a8a440ca858243d870c5b4d9/latest.md) | 2026-12-22 | 2026-12-22T21:21:21+08:00 | partial_research |
 
 ## 按需读取
 
