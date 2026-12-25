@@ -1,7 +1,7 @@
 # 沪深主板A股收盘快照
 
 交易日：2026-12-25；状态：complete；股票数：3193/3193。
-采集：2026-12-25T15:01:23.012995+08:00；完成：2026-12-25T15:01:34.768339+08:00。
+采集：2026-12-25T21:37:05.809339+08:00；完成：2026-12-25T21:37:26.829849+08:00。
 
 [完整性清单](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/latest.json) · [全部股票CSV](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/quotes.csv) · [全部股票JSON](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/close/snapshot.json)
 
