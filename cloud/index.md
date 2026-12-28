@@ -1,15 +1,15 @@
 # 腾讯云行情GitHub中转统一入口
 
-转接页面生成时间：2026-12-25T21:22:24.039049+08:00（不是行情采集时间）
+转接页面生成时间：2026-12-28T11:36:21.694634+08:00（不是行情采集时间）
 手机普通ChatGPT优先读取 [一次读取入口](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/START_HERE.md)。
 先核对下表各自交易日。午间、收盘和研究时点独立；缺失不补零。
-当前最新有效行情：2026-12-25 close；采集观察时间：2026-12-25T15:05:01.334498+08:00；运行号：20261225T150501334498+0800；状态：partial。
+当前最新有效行情：2026-12-28 midday；采集观察时间：2026-12-28T11:36:21.566372+08:00；运行号：20261228T113501883274+0800-06ac83449d；状态：partial。
 
 
 | 内容 | 交易日 | 观察时点 | 状态 |
 |---|---|---|---|
 | [close](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/close/2026-12-25/20261225T150501334498%2B0800/latest.md) | 2026-12-25 | 2026-12-25T15:05:01.334498+08:00 | partial |
-| [midday](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/midday/2026-12-25/20261225T120501597154%2B0800-e51d659c03/latest.md) | 2026-12-25 | 2026-12-25T12:06:15.682914+08:00 | partial |
+| [midday](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/midday/2026-12-28/20261228T113501883274%2B0800-06ac83449d/latest.md) | 2026-12-28 | 2026-12-28T11:36:21.566372+08:00 | partial |
 | [lifecycle](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/lifecycle/2026-12-25/20261225T212002-4221bc0f19234ac595a4a8dcd6fa8dad/latest.md) | 2026-12-25 | 2026-12-25T21:20:52.836665+08:00 | partial |
 | [research-v2](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/cloud/archive/research-v2/2026-12-25/20261225T212123-27246059a0ee4debb9e7d66835fa5cb4/latest.md) | 2026-12-25 | 2026-12-25T21:21:23+08:00 | partial_research |
 
