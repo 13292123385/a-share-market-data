@@ -1,7 +1,7 @@
 # 沪深主板A股午盘快照
 
-交易日：2026-12-28；状态：complete；股票数：3193/3193。
-采集：2026-12-28T11:31:34.974971+08:00；完成：2026-12-28T11:32:01.617626+08:00。
+交易日：2026-12-29；状态：complete；股票数：3193/3193。
+采集：2026-12-29T11:31:13.819985+08:00；完成：2026-12-29T11:31:36.295409+08:00。
 
 [完整性清单](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/midday/latest.json) · [全部股票CSV](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/midday/quotes.csv) · [全部股票JSON](https://raw.githubusercontent.com/13292123385/a-share-market-data/main/market/midday/snapshot.json)
 
