@@ -1,65 +1,65 @@
 {
-  "trade_date": "2026-12-28",
-  "published_at": "2026-12-29T11:02:11.426096+08:00",
-  "fetched_at": "2026-12-28T22:23:10.384601+08:00",
+  "trade_date": "2026-12-29",
+  "published_at": "2026-12-29T19:16:29.013280+08:00",
+  "fetched_at": "2026-12-29T19:09:26.173939+08:00",
   "collection_status": "complete",
   "status": "complete",
   "research_status": "available",
   "missing_data": [],
   "verified": {
-    "mainboard_limit_up_count": 41,
-    "mainboard_height": 3.0,
-    "first_board_candidates": 35,
+    "mainboard_limit_up_count": 52,
+    "mainboard_height": 4.0,
+    "first_board_candidates": 45,
     "all_day_one_word_excluded": 1,
     "one_word_unknown": 0,
-    "broken_count": 13,
-    "limit_down_count": 45,
+    "broken_count": 12,
+    "limit_down_count": 15,
     "indices": [
       {
         "name": "上证指数",
         "symbol": "sh000001",
-        "date": "2026-12-28T00:00:00.000",
-        "open": 3548.47,
-        "close": 3553.67,
-        "high": 3562.59,
-        "low": 3545.27,
-        "amount": 380010475.0
+        "date": "2026-12-29T00:00:00.000",
+        "open": 3554.26,
+        "close": 3562.5,
+        "high": 3568.85,
+        "low": 3547.26,
+        "amount": 400978698.0
       },
       {
         "name": "深证成指",
         "symbol": "sz399001",
-        "date": "2026-12-28T00:00:00.000",
-        "open": 10262.56,
-        "close": 10274.88,
-        "high": 10343.61,
-        "low": 10225.6,
-        "amount": 456099394.0
+        "date": "2026-12-29T00:00:00.000",
+        "open": 10290.12,
+        "close": 10317.81,
+        "high": 10388.24,
+        "low": 10236.56,
+        "amount": 483071637.0
       },
       {
         "name": "创业板指",
         "symbol": "sz399006",
-        "date": "2026-12-28T00:00:00.000",
-        "open": 2177.17,
-        "close": 2194.4,
-        "high": 2212.06,
-        "low": 2169.23,
-        "amount": 126144249.0
+        "date": "2026-12-29T00:00:00.000",
+        "open": 2201.02,
+        "close": 2199.48,
+        "high": 2229.39,
+        "low": 2181.91,
+        "amount": 131451701.0
       },
       {
         "name": "中证2000",
         "symbol": "csi932000",
-        "date": "2026-12-28T00:00:00.000",
-        "close": 2467.33,
+        "date": "2026-12-29T00:00:00.000",
+        "close": 2495.75,
         "source": "中证指数官网",
         "index_code": "932000"
       }
     ]
   },
   "market_estimates": {
-    "up": 2030,
-    "down": 3355,
-    "flat": 200,
-    "turnover_yuan": 1141081989977.0,
+    "up": 3472,
+    "down": 1954,
+    "flat": 159,
+    "turnover_yuan": 1171591934348.0,
     "records": 5585,
     "unknown_direction": 0,
     "unknown_amount": 0,
@@ -75,27 +75,22 @@
   "verified_tradable_rate": null,
   "note": "公开行情研究数据；不含私有代码、账户信息或真实策略收益。先核对trade_date和缺失项目。",
   "followup": {
-    "rows": 65,
-    "prices_available": 65,
+    "rows": 51,
+    "prices_available": 51,
     "missing_archive_dates": [],
     "missing_price_codes": [],
     "note": "按交易日追踪首板后第1/2个交易日，不推断成交或策略收益"
   },
   "last_attempt": {
-    "trade_date": "2026-11-27",
-    "fetched_at": "2026-12-29T11:00:17.767724+08:00",
-    "status": "partial",
-    "collection_status": "partial",
-    "collection_failures": [
-      "broken",
-      "limit_down",
-      "limit_up",
-      "yesterday_pool"
-    ]
+    "trade_date": "2026-12-29",
+    "fetched_at": "2026-12-29T19:09:26.173939+08:00",
+    "status": "complete",
+    "collection_status": "complete",
+    "collection_failures": []
   },
   "market_snapshot": {
-    "trade_date": "2026-12-28",
-    "fetched_at": "2026-12-28T22:23:10.384601+08:00",
+    "trade_date": "2026-12-29",
+    "fetched_at": "2026-12-29T19:09:26.173939+08:00",
     "records": 5585,
     "status": "available",
     "source": "新浪",
